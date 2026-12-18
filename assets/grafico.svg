@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 252" font-family="sans-serif">
+<rect width="760" height="252" fill="#0b1220"/>
+<text x="32" y="44" fill="#eef4fb" font-size="24" font-weight="bold">ARA 1930 · grams per component</text>
+<text x="32" y="92" fill="#c8d6e4" font-size="16">batter</text>
+<rect x="300" y="72" width="380.0" height="26" rx="13" fill="#f59e0b"/>
+<text x="692.0" y="92" fill="#eef4fb" font-size="16" font-weight="bold">3116 g</text>
+<text x="32" y="146" fill="#c8d6e4" font-size="16">filling</text>
+<rect x="300" y="126" width="63.2" height="26" rx="13" fill="#f472b6"/>
+<text x="375.2" y="146" fill="#eef4fb" font-size="16" font-weight="bold">518 g</text>
+<text x="32" y="200" fill="#c8d6e4" font-size="16">frosting</text>
+<rect x="300" y="180" width="77.6" height="26" rx="13" fill="#fbbf24"/>
+<text x="389.6" y="200" fill="#eef4fb" font-size="16" font-weight="bold">636 g</text>
+</svg>
