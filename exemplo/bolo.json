@@ -1,0 +1,12 @@
+{
+  "diameter_cm": 20,
+  "layer_height_cm": 4,
+  "layers": [
+    {"flavor": "vanilla", "filling": "brigadeiro"},
+    {"flavor": "chocolate", "filling": "brigadeiro"},
+    {"flavor": "vanilla", "filling": "brigadeiro"},
+    {"flavor": "chocolate", "filling": "brigadeiro"}
+  ],
+  "frosting": "buttercream",
+  "techniques": ["piping", "drip"]
+}
